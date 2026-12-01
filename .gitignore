@@ -7,3 +7,6 @@
 
 # Don't commit personal transcripts
 transcripts/
+
+# CI workflows
+!.github/workflows/*.yml
