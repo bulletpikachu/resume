@@ -139,11 +139,13 @@
 \section{Projects}
     \resumeSubHeadingListStart
         \resumeProjectHeading
-          {\href{https://tu.bulletmaji.me/}{\textbf{ttrm2mp4}} $|$ \emph{Electron, C++, Metal, Direct3D 11, NVENC}}{Nov 2026}
-          \resumeItemListStart
+          {\href{https://tu.bulletmaji.me/}{\textbf{ttrm2mp4}} $|$ \emph{Electron, C++, Metal, Direct3D 11, Node.js, SQLite, FFmpeg}}{Nov 2026}
+        \resumeItemListStart
             \resumeItem{Built an offline TETR.IO replay renderer that processed a \textbf{186-second} match in \textbf{17.8 seconds} on Apple M3 Pro (\textbf{10.4× real time}) using Metal rendering and GPU-side NV12 conversion.}
             \resumeItem{Achieved \textbf{7.2× real time} on an NVIDIA RTX 2060 using parallel Direct3D 11 rendering and NVENC hardware H.264 encoding.}
-          \resumeItemListEnd
+            \resumeItem{Built a Discord bot front end with a persistent SQLite render queue, per-user limits, and SHA-256 replay deduplication that returns cached renders instantly.}
+            \resumeItem{Kept videos under Discord's embed limit by computing bitrate from match length and stepping down to 720p/30 fps, served from a self-hosted media server with HTTP range requests for seeking.}
+        \resumeItemListEnd
       \resumeProjectHeading
           {\href{https://tcg.bulletmaji.me}{\textbf{BulletTCG}} $|$ \emph{Python, Flask, NumPy, SQLite, Google AI Studio}}
           {Oct. 2026 -- Present}
@@ -161,13 +163,6 @@
             \resumeItem{Built a Canvas LMS integration delivering per-timezone daily assignment digests, with feed URLs encrypted at rest and stale-cache fallback when Canvas is unavailable.}
     
           \resumeItemListEnd
-      \resumeProjectHeading
-           {\textbf{Poker Ledger} $|$ \emph{Flask, Javascript, CSS, HTML, SQLite}}
-           {June 2026}
-           \resumeItemListStart
-             \resumeItem{Created a Flask and SQLite application for managing home poker sessions, tracking buy-ins, rebuys, cash-outs, and settlements while calculating player profits and a cumulative leaderboard.}
-             \resumeItem{Deployed in local home games, tracking a \textbf{5-figure balance} across many sessions for \textbf{37 unique players}.}
-           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------
