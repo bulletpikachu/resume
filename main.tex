@@ -153,12 +153,13 @@
              \resumeItem{Added collections, live pricing, public sharing, CSV and image exports, CSRF protection, IP-based rate limiting, account and collection quotas, and secure image proxying.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\href{https://github.com/bulletpikachu/nabemono-public}{\textbf{LLM Discord Harness}} $|$ \emph{Python, Docker, Github Actions, Google AI Studio, SQLite}}{May 2026 -- Present}
+          {\href{https://github.com/bulletpikachu/nabemono-public}{\textbf{LLM Discord Harness}} $|$ \emph{Python, discord.py, Gemini API, Docker, SQLite}}{May 2026 -- Present}
           \resumeItemListStart
-            \resumeItem{Built a Python conversational LLM agent that's deployed \textbf{24/7} within free provider quotas.}
-            \resumeItem{Built a CI/CD pipeline with GitHub Actions to automatically deploy changes from the main branch to the production server, where it is deployed to a UCI club discord server with \textbf{100+ members}. }
-            \resumeItem{Built agent tools for live web search, HTML page fetch/extraction, and offline Wikipedia retrieval from a local Kiwix ZIM archive.}
-            \resumeItem{Designed and implemented a two-tier memory system pairing a per-channel message short-term memory with SQLite-backed vector retrieval, embedding facts via FastEmbed (BGE), ranking by cosine similarity and importance, and deduplicating near-identical entries to keep injected context small.}
+            \resumeItem{Deployed a discord bot LLM harness \textbf{24/7} to a UCI club Discord server with \textbf{100+ members}, self-hosted on a home server tunneled to a VPS running a Sub2API gateway and a Caddy reverse proxy for a password-protected admin dashboard.}
+            \resumeItem{Designed an image pipeline that lets a text-only response model reason about images: Gemini captions each image in the background, swaps the caption into the prompt, and answers follow-up questions about one image on demand as a tool-call.}
+            \resumeItem{Designed an autonomous-reply system where a decision model scores whether the bot should respond to a conversation, gated by confidence thresholds, quiet-window timers, and race checks.}
+            \resumeItem{Built a Canvas LMS integration delivering per-timezone daily assignment digests, with feed URLs encrypted at rest and stale-cache fallback when Canvas is unavailable.}
+    
           \resumeItemListEnd
       \resumeProjectHeading
            {\textbf{Poker Ledger} $|$ \emph{Flask, Javascript, CSS, HTML, SQLite}}
